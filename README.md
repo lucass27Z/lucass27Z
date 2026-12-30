@@ -8,7 +8,7 @@ Desenvolvedor front-end. Trabalho principalmente com **React** e **TypeScript**,
 
 - **[pp](https://github.com/lucass27Z/pp)**: aplicativo desktop local de notas e capturas de tela, em Rust
 - **[gitlu](https://github.com/lucass27Z/gitlu)**: cliente Git, em TypeScript
-- **[who.ia.br](https://who.ia.br)**: meu portfólio, em React + TypeScript com Vite
+- **[who.ia.br](https://who.ia.br)**: meu portfólio
 
 ## Tecnologias
 
